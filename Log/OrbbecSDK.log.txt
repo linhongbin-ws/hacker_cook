@@ -1,0 +1,1231 @@
+[04/25 16:39:59.038491][info][53110][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 16:39:59.038612][info][53110][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 16:39:59.038668][info][53110][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:39:59.038721][info][53110][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 16:40:01.051151][info][53110][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 16:40:01.051195][info][53110][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:40:01.051290][warning][53110][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 16:40:01.051305][warning][53110][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 16:40:01.051323][warning][53110][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 16:40:01.053580][warning][53110][ObLibuvcDevicePort.cpp:71] uvc_open failed: [Path: 1-2.3-12.0, Return Code: -6]
+[04/25 16:40:01.055715][warning][53110][ObLibuvcDevicePort.cpp:71] uvc_open failed: [Path: 1-2.3-12.0, Return Code: -6]
+[04/25 16:40:01.055765][warning][53110][DeviceBase.cpp:343] Execute failure! A std::exception has occurred!
+ - where: DeviceBase.cpp(343):getComponent
+ - msg: uvc_open failed: [Path: 1-2.3-12.0, Return Code: -6]
+ - type: St13runtime_error
+[04/25 16:41:49.079766][info][54634][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 16:41:49.079805][info][54634][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 16:41:49.079813][info][54634][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:41:49.079822][info][54634][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 16:41:50.307964][info][54698][DeviceManager.cpp:266] Device changed! removed: 1, added: 0
+[04/25 16:41:50.308009][info][54698][DeviceManager.cpp:25] Removed device(s) list: (1)
+[04/25 16:41:50.308017][info][54698][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:41:50.308024][info][54698][DeviceManager.cpp:25] Current device(s) list: (0)
+[04/25 16:41:51.085220][info][54634][DeviceManager.cpp:25] Current device(s) list: (0)
+[04/25 16:41:51.085251][warning][54634][ObException.hpp:48] No device found
+[04/25 16:43:44.642484][info][55774][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 16:43:44.642531][info][55774][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 16:43:44.642539][info][55774][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:43:44.642549][info][55774][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 16:43:46.668149][info][55774][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 16:43:46.668188][info][55774][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:43:46.668269][warning][55774][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 16:43:46.668280][warning][55774][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 16:43:46.668300][warning][55774][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 16:43:46.690865][info][55774][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 16:43:46.690911][info][55774][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x59D8E60EF8F0
+[04/25 16:43:46.690987][warning][55774][ObException.cpp:8] No any enabled stream profile
+[04/25 16:43:46.741020][info][55774][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x59D8E60EF8F0
+[04/25 16:43:46.744833][info][55774][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 16:43:46.744852][info][55774][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 16:45:24.462389][info][56198][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 16:45:24.462462][info][56198][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 16:45:24.462473][info][56198][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:45:24.462483][info][56198][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 16:45:26.483366][info][56198][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 16:45:26.483402][info][56198][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:45:26.483484][warning][56198][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 16:45:26.483496][warning][56198][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 16:45:26.483509][warning][56198][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 16:45:26.506234][info][56198][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 16:45:26.506283][info][56198][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x57A26E4BEF70
+[04/25 16:45:26.515803][warning][56198][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 16:45:26.524599][info][56198][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 16:45:26.525462][info][56198][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 16:45:26.525484][info][56198][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 16:45:26.525501][info][56198][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 16:45:26.525509][info][56198][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 16:45:26.531261][info][56198][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 16:45:26.531279][info][56198][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 16:45:26.531287][info][56198][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 16:45:26.538490][info][56198][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 16:45:26.538513][info][56198][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 16:45:26.761632][info][56280][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 16:45:26.960981][info][56274][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 16:45:31.765787][info][56280][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.376497fps
+[04/25 16:45:31.765878][info][56284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.388245fps
+[04/25 16:45:31.969198][info][56274][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=10.181673fps
+[04/25 16:45:31.972209][info][56286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.197961fps
+[04/25 16:46:01.421490][info][56763][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 16:46:01.421540][info][56763][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 16:46:01.421548][info][56763][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:46:01.421556][info][56763][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 16:46:03.447544][info][56763][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 16:46:03.447591][info][56763][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:46:03.447665][warning][56763][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 16:46:03.447680][warning][56763][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 16:46:03.447693][warning][56763][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 16:46:03.470178][info][56763][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 16:46:03.470216][info][56763][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x64E367625AB0
+[04/25 16:46:03.479665][warning][56763][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 16:46:03.488168][info][56763][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 16:46:03.489057][info][56763][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 16:46:03.489075][info][56763][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 16:46:03.489087][info][56763][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 16:46:03.489092][info][56763][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 16:46:03.494978][info][56763][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 16:46:03.495007][info][56763][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 16:46:03.495016][info][56763][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 16:46:03.502243][info][56763][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 16:46:03.502269][info][56763][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 16:46:03.635358][info][56830][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 16:46:03.835031][info][56825][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 16:46:08.638955][info][56830][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=28.183092fps
+[04/25 16:46:08.639098][info][56832][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=28.188725fps
+[04/25 16:46:08.843160][info][56825][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=10.183706fps
+[04/25 16:46:08.846785][info][56834][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.197961fps
+[04/25 16:46:13.644016][info][56830][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.370628fps
+[04/25 16:46:13.644110][info][56832][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.370628fps
+[04/25 16:46:13.853151][info][56825][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 16:46:13.856275][info][56834][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 16:46:17.080153][info][56763][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 16:46:17.080183][info][56763][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 16:46:17.080206][info][56763][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 16:46:17.093804][info][56763][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 16:46:17.093856][info][56763][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 16:46:17.093869][info][56763][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 16:46:17.104523][info][56763][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 16:46:17.104658][info][56763][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 16:46:17.104671][info][56763][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 16:46:17.107300][info][56763][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 16:46:17.107361][info][56763][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x64E367625AB0
+[04/25 16:46:17.107494][info][56763][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 16:46:17.110932][info][56763][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 16:46:17.110957][info][56763][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 16:46:17.111009][info][56763][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 16:46:17.112407][info][56763][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 16:46:17.112427][info][56763][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 16:46:46.715144][info][57041][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 16:46:46.715201][info][57041][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 16:46:46.715212][info][57041][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:46:46.715222][info][57041][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 16:46:48.726292][info][57041][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 16:46:48.726334][info][57041][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 16:46:48.726471][warning][57041][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 16:46:48.726489][warning][57041][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 16:46:48.726513][warning][57041][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 16:46:48.749150][info][57041][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 16:46:48.749211][info][57041][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x5A09820D78E0
+[04/25 16:46:48.759138][warning][57041][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 16:46:48.767763][info][57041][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 16:46:48.768642][info][57041][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 16:46:48.768661][info][57041][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 16:46:48.768678][info][57041][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 16:46:48.768687][info][57041][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 16:46:48.771849][warning][57141][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16191, expected=1792000 @Depth
+[04/25 16:46:48.771862][info][57041][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 16:46:48.771890][info][57041][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 16:46:48.771899][info][57041][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 16:46:48.779023][info][57041][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 16:46:48.779041][info][57041][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 16:46:48.886726][warning][57142][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 16:46:48.939737][info][57142][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 16:46:49.123003][warning][57141][ObException.hpp:48] Update data size(2118333) > data buffer size! (1792000)
+[04/25 16:46:49.123115][warning][57141][ObLibuvcDevicePort.cpp:465] Execute failure! A libobsensor_exception has occurred!
+ - where: ObLibuvcDevicePort.cpp(465):onFrameCallback
+ - msg: Update data size(2118333) > data buffer size! (1792000)
+ - type: N11libobsensor16memory_exceptionE
+[04/25 16:46:49.222855][info][57141][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 16:46:49.265877][warning][57041][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Premature end of JPEG file
+[04/25 16:46:49.265908][error][57041][PointCloudProcess.cpp:322] get rgb data failed!
+[04/25 16:46:50.630027][warning][57147][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 16:46:51.894843][warning][57143][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**4 logs in 3008ms, last: 16:46:48.918132**]
+[04/25 16:46:51.950303][warning][57145][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=671518, expected=1792000 @Depth [**3 logs in 3178ms, last: 16:46:48.985748**]
+[04/25 16:46:53.638561][warning][57147][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**24 logs in 3008ms**]
+[04/25 16:46:53.835611][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=10.071090fps
+[04/25 16:46:53.895895][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=30.345379fps
+[04/25 16:46:53.962525][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.669455fps
+[04/25 16:46:54.242537][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.189810fps
+[04/25 16:46:54.743007][warning][57041][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Corrupt JPEG data: premature end of data segment
+[04/25 16:46:54.743051][error][57041][PointCloudProcess.cpp:322] get rgb data failed!
+[04/25 16:46:58.850874][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 16:46:58.924191][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.827005fps
+[04/25 16:46:58.991305][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.827005fps
+[04/25 16:46:59.254936][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.976057fps
+[04/25 16:46:59.657320][warning][57147][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**46 logs in 6018ms**]
+[04/25 16:46:59.989875][warning][57176][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Premature end of JPEG file [**1 logs in 5246ms, last: 16:46:56.989687**]
+[04/25 16:46:59.989897][error][57177][PointCloudProcess.cpp:322] get rgb data failed! [**1 logs in 5246ms, last: 16:46:56.989761**]
+[04/25 16:47:03.866679][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.968102fps
+[04/25 16:47:03.928885][warning][57197][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Premature end of JPEG file [**1 logs in 3938ms, last: 16:47:00.928686**]
+[04/25 16:47:03.928871][error][57198][PointCloudProcess.cpp:322] get rgb data failed! [**1 logs in 3938ms, last: 16:47:00.928739**]
+[04/25 16:47:03.936584][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.329609fps
+[04/25 16:47:04.003101][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.329609fps
+[04/25 16:47:04.270158][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 16:47:07.395172][warning][57213][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Premature end of JPEG file [**1 logs in 3466ms, last: 16:47:04.395037**]
+[04/25 16:47:07.395192][error][57214][PointCloudProcess.cpp:322] get rgb data failed! [**1 logs in 3466ms, last: 16:47:04.395075**]
+[04/25 16:47:08.880721][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 16:47:08.954638][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.493822fps
+[04/25 16:47:09.021006][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.493822fps
+[04/25 16:47:09.286524][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 16:47:11.693694][warning][57147][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**92 logs in 12036ms**]
+[04/25 16:47:11.783391][warning][57233][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Premature end of JPEG file [**2 logs in 4388ms, last: 16:47:09.784271**]
+[04/25 16:47:11.783397][error][57234][PointCloudProcess.cpp:322] get rgb data failed! [**2 logs in 4388ms, last: 16:47:09.784276**]
+[04/25 16:47:13.896025][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.968102fps
+[04/25 16:47:13.969889][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.910271fps
+[04/25 16:47:14.036747][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 16:47:14.300497][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.972078fps
+[04/25 16:47:18.671257][warning][57041][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Corrupt JPEG data: premature end of data segment [**4 logs in 6887ms**]
+[04/25 16:47:18.671356][error][57041][PointCloudProcess.cpp:322] get rgb data failed! [**4 logs in 6887ms**]
+[04/25 16:47:18.911416][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 16:47:18.980370][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.535023fps
+[04/25 16:47:19.047422][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.535023fps
+[04/25 16:47:19.315754][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 16:47:23.925724][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 16:47:23.999622][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.687189fps
+[04/25 16:47:24.066333][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.687189fps
+[04/25 16:47:24.330856][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 16:47:28.941113][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.968102fps
+[04/25 16:47:29.013702][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.716793fps
+[04/25 16:47:29.079830][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.722721fps
+[04/25 16:47:29.345790][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 16:47:32.653476][warning][57274][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Premature end of JPEG file [**5 logs in 13982ms, last: 16:47:28.578557**]
+[04/25 16:47:32.653507][error][57275][PointCloudProcess.cpp:322] get rgb data failed! [**5 logs in 13982ms, last: 16:47:28.578562**]
+[04/25 16:47:33.956220][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 16:47:34.021571][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.752398fps
+[04/25 16:47:34.088219][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.746458fps
+[04/25 16:47:34.360670][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 16:47:35.764765][warning][57147][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**179 logs in 24071ms**]
+[04/25 16:47:38.970844][info][57141][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 16:47:39.038034][info][57142][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.898344fps
+[04/25 16:47:39.104966][info][57144][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.904308fps
+[04/25 16:47:39.376126][info][57147][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 16:47:39.426500][info][57041][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 16:47:39.426528][info][57041][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 16:47:39.426552][info][57041][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 16:47:39.437174][info][57041][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 16:47:39.437235][info][57041][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 16:47:39.437251][info][57041][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 16:47:39.449543][info][57041][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 16:47:39.449620][info][57041][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 16:47:39.449628][info][57041][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 16:47:39.450528][info][57041][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 16:47:39.450568][info][57041][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x5A09820D78E0
+[04/25 16:47:39.450644][info][57041][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 16:47:39.452153][info][57041][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 16:47:39.452163][info][57041][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 16:47:39.452192][info][57041][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 16:47:39.453333][info][57041][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 16:47:39.453343][info][57041][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 16:47:40.137062][warning][57304][FormatConverterProcess.cpp:344] Failed to decode mjpeg frame to rgb! Premature end of JPEG file [**6 logs in 7483ms, last: 16:47:38.438759**]
+[04/25 16:47:40.137149][error][57305][PointCloudProcess.cpp:322] get rgb data failed! [**6 logs in 7483ms, last: 16:47:38.438764**]
+[04/25 16:47:40.137417][warning][57322][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**26 logs in 4372ms, last: 16:47:39.376118**]
+[04/25 17:31:38.927166][info][70100][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:31:38.927760][info][70100][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:31:38.927770][info][70100][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:31:38.927778][info][70100][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:31:40.932908][info][70100][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:31:40.932955][info][70100][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:31:40.933063][warning][70100][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:31:40.933084][warning][70100][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:31:40.933107][warning][70100][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:31:40.955690][info][70100][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:31:40.955743][info][70100][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x5730C4B10F40
+[04/25 17:31:40.965673][warning][70100][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:31:40.974205][info][70100][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:31:40.975074][info][70100][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:31:40.975092][info][70100][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:31:40.975103][info][70100][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:31:40.975110][info][70100][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:31:40.978290][info][70100][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:31:40.978301][info][70100][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:31:40.978309][info][70100][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:31:40.985260][info][70100][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:31:40.985272][info][70100][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:31:41.110149][warning][70565][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:31:41.130401][warning][70564][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16384, expected=1792000 @Depth
+[04/25 17:31:41.146503][info][70565][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:31:41.322419][warning][70564][ObException.hpp:48] Update data size(1808276) > data buffer size! (1792000)
+[04/25 17:31:41.322501][warning][70564][ObLibuvcDevicePort.cpp:465] Execute failure! A libobsensor_exception has occurred!
+ - where: ObLibuvcDevicePort.cpp(465):onFrameCallback
+ - msg: Update data size(1808276) > data buffer size! (1792000)
+ - type: N11libobsensor16memory_exceptionE
+[04/25 17:31:41.422419][info][70564][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:31:42.528633][warning][70571][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 17:31:42.732868][info][70100][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:31:42.732897][info][70100][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:31:42.732918][info][70100][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:31:42.745122][info][70100][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:31:42.745181][info][70100][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:31:42.745196][info][70100][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:31:42.754119][info][70100][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:31:42.754213][info][70100][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:31:42.754222][info][70100][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:31:42.755103][info][70100][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:31:42.755140][info][70100][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x5730C4B10F40
+[04/25 17:31:42.755228][info][70100][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:31:42.756747][info][70100][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:31:42.756758][info][70100][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:31:42.756816][info][70100][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:31:42.757896][info][70100][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:31:42.757910][info][70100][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:31:42.923325][warning][70567][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**2 logs in 1813ms, last: 17:31:41.125045**]
+[04/25 17:31:42.923481][warning][70568][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16250, expected=1792000 @Depth [**26 logs in 1793ms, last: 17:31:41.220503**]
+[04/25 17:31:42.923732][warning][70603][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**2 logs in 395ms, last: 17:31:42.728829**]
+[04/25 17:32:33.114418][info][70920][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:32:33.114520][info][70920][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:32:33.114543][info][70920][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:32:33.114557][info][70920][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:32:35.125310][info][70920][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:32:35.125356][info][70920][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:32:35.125485][warning][70920][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:32:35.125573][warning][70920][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:32:35.125598][warning][70920][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:32:35.148521][info][70920][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:32:35.148587][info][70920][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x62EF25142920
+[04/25 17:32:35.158644][warning][70920][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:32:35.167540][info][70920][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:32:35.168494][info][70920][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:32:35.168516][info][70920][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:32:35.168532][info][70920][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:32:35.168540][info][70920][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:32:35.171835][info][70920][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:32:35.171854][info][70920][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:32:35.171866][info][70920][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:32:35.178958][info][70920][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:32:35.178975][info][70920][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:32:35.295480][warning][71108][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:32:35.372612][info][71108][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:32:35.392602][warning][71107][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=81854, expected=1792000 @Depth
+[04/25 17:32:35.583252][info][71107][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:32:36.888184][warning][71115][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 17:32:38.300124][warning][71110][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**3 logs in 3004ms, last: 17:32:35.339488**]
+[04/25 17:32:38.398750][warning][71112][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=65356, expected=1792000 @Depth [**31 logs in 3006ms, last: 17:32:35.487668**]
+[04/25 17:32:39.896206][warning][71115][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**21 logs in 3008ms**]
+[04/25 17:32:40.300742][info][71108][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.970030fps
+[04/25 17:32:40.394851][info][71107][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=16.193523fps
+[04/25 17:32:40.400439][info][71111][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.639944fps
+[04/25 17:32:40.598139][info][71115][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.193884fps
+[04/25 17:32:41.543815][info][70920][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:32:41.543860][info][70920][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:32:41.543884][info][70920][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:32:41.555263][info][70920][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:32:41.555309][info][70920][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:32:41.555321][info][70920][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:32:41.564886][info][70920][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:32:41.564958][info][70920][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:32:41.564964][info][70920][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:32:41.565883][info][70920][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:32:41.565925][info][70920][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x62EF25142920
+[04/25 17:32:41.566011][info][70920][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:32:41.567514][info][70920][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:32:41.567523][info][70920][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:32:41.567573][info][70920][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:32:41.568686][info][70920][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:32:41.568695][info][70920][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:32:42.322468][warning][71191][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**11 logs in 2426ms, last: 17:32:41.501728**]
+[04/25 17:33:06.552217][info][71316][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:33:06.552260][info][71316][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:33:06.552268][info][71316][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:33:06.552276][info][71316][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:33:08.579035][info][71316][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:33:08.579082][info][71316][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:33:08.579184][warning][71316][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:33:08.579200][warning][71316][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:33:08.579221][warning][71316][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:33:08.678342][info][71316][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:33:08.678423][info][71316][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x602B40CACA30
+[04/25 17:33:08.688176][warning][71316][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:33:08.697194][info][71316][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:33:08.698167][info][71316][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:33:08.698196][info][71316][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:33:08.698212][info][71316][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:33:08.698221][info][71316][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:33:08.701435][warning][71507][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16250, expected=1792000 @Depth
+[04/25 17:33:08.701605][info][71316][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:33:08.701619][info][71316][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:33:08.701626][info][71316][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:33:08.708623][info][71316][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:33:08.708645][info][71316][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:33:08.825251][warning][71508][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:33:08.915582][info][71508][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:33:09.080584][info][71507][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:33:10.386869][warning][71518][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 17:33:11.847802][warning][71510][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**2 logs in 3022ms, last: 17:33:08.882775**]
+[04/25 17:33:11.889690][warning][71511][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=48994, expected=1792000 @Depth [**26 logs in 3188ms, last: 17:33:08.986378**]
+[04/25 17:33:11.993483][info][71316][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:33:11.993515][info][71316][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:33:11.993541][info][71316][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:33:12.004613][info][71316][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:33:12.004670][info][71316][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:33:12.004687][info][71316][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:33:12.017365][info][71316][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:33:12.017464][info][71316][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:33:12.017474][info][71316][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:33:12.018352][info][71316][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:33:12.018389][info][71316][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x602B40CACA30
+[04/25 17:33:12.018487][info][71316][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:33:12.020104][info][71316][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:33:12.020112][info][71316][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:33:12.020161][info][71316][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:33:12.021286][info][71316][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:33:12.021295][info][71316][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:33:12.187074][warning][71567][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**12 logs in 1800ms, last: 17:33:11.991366**]
+[04/25 17:33:37.250334][info][71705][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:33:37.250385][info][71705][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:33:37.250394][info][71705][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:33:37.250403][info][71705][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:33:39.271286][info][71705][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:33:39.271321][info][71705][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:33:39.271404][warning][71705][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:33:39.271416][warning][71705][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:33:39.271431][warning][71705][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:33:39.293981][info][71705][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:33:39.294034][info][71705][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x5771ED478CD0
+[04/25 17:33:39.303701][warning][71705][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:33:39.312395][info][71705][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:33:39.313271][info][71705][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:33:39.313287][info][71705][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:33:39.313300][info][71705][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:33:39.313307][info][71705][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:33:39.316421][info][71705][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:33:39.316434][info][71705][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:33:39.316441][info][71705][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:33:39.323474][info][71705][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:33:39.323488][info][71705][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:33:39.441789][warning][71887][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:33:39.476510][warning][71886][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16189, expected=1792000 @Depth
+[04/25 17:33:39.484744][info][71887][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:33:39.669377][warning][71886][ObException.hpp:48] Update data size(1801429) > data buffer size! (1792000)
+[04/25 17:33:39.669474][warning][71886][ObLibuvcDevicePort.cpp:465] Execute failure! A libobsensor_exception has occurred!
+ - where: ObLibuvcDevicePort.cpp(465):onFrameCallback
+ - msg: Update data size(1801429) > data buffer size! (1792000)
+ - type: N11libobsensor16memory_exceptionE
+[04/25 17:33:39.769770][info][71886][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:33:40.669124][info][71705][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:33:40.669165][info][71705][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:33:40.669185][info][71705][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:33:40.677207][info][71705][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:33:40.677274][info][71705][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:33:40.677291][info][71705][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:33:40.689073][info][71705][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:33:40.689143][info][71705][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:33:40.689152][info][71705][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:33:40.690064][info][71705][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:33:40.690107][info][71705][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x5771ED478CD0
+[04/25 17:33:40.690186][info][71705][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:33:40.691722][info][71705][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:33:40.691735][info][71705][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:33:40.691797][info][71705][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:33:40.692885][info][71705][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:33:40.692898][info][71705][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:33:40.860808][warning][71889][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**3 logs in 1418ms, last: 17:33:39.460504**]
+[04/25 17:33:40.860933][warning][71890][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16232, expected=1792000 @Depth [**20 logs in 1384ms, last: 17:33:39.568612**]
+[04/25 17:34:13.581249][info][72068][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:34:13.581302][info][72068][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:34:13.581310][info][72068][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:34:13.581320][info][72068][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:34:15.586767][info][72068][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:34:15.586806][info][72068][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:34:15.586913][warning][72068][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:34:15.586928][warning][72068][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:34:15.586953][warning][72068][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:34:15.609464][info][72068][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:34:15.609526][info][72068][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x568C8BD2C650
+[04/25 17:34:15.619200][warning][72068][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:34:15.627603][info][72068][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:34:15.628479][info][72068][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:34:15.628503][info][72068][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:34:15.628519][info][72068][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:34:15.628538][info][72068][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:34:15.631706][info][72068][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:34:15.631727][info][72068][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:34:15.631736][info][72068][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:34:15.638758][info][72068][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:34:15.638771][info][72068][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:34:15.743312][warning][72267][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:34:15.771636][warning][72266][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=32768, expected=1792000 @Depth
+[04/25 17:34:15.799575][info][72267][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:34:15.976550][warning][72266][ObException.hpp:48] Update data size(1839844) > data buffer size! (1792000)
+[04/25 17:34:15.976635][warning][72266][ObLibuvcDevicePort.cpp:465] Execute failure! A libobsensor_exception has occurred!
+ - where: ObLibuvcDevicePort.cpp(465):onFrameCallback
+ - msg: Update data size(1839844) > data buffer size! (1792000)
+ - type: N11libobsensor16memory_exceptionE
+[04/25 17:34:16.076777][info][72266][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:34:17.384026][warning][72286][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 17:34:18.750327][warning][72270][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**4 logs in 3006ms, last: 17:34:15.775805**]
+[04/25 17:34:18.782787][warning][72271][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=163699, expected=1792000 @Depth [**28 logs in 3011ms, last: 17:34:15.861519**]
+[04/25 17:34:20.391584][warning][72286][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**22 logs in 3007ms**]
+[04/25 17:34:20.754733][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=30.732388fps
+[04/25 17:34:20.789983][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=15.344758fps
+[04/25 17:34:20.821857][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=30.073690fps
+[04/25 17:34:21.097887][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.183706fps
+[04/25 17:34:25.769461][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.910271fps
+[04/25 17:34:25.803936][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 17:34:25.835869][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.916235fps
+[04/25 17:34:26.109402][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.976057fps
+[04/25 17:34:26.409570][warning][72286][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**43 logs in 6017ms**]
+[04/25 17:34:30.782404][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.523239fps
+[04/25 17:34:30.818995][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:34:30.848619][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.523239fps
+[04/25 17:34:31.123539][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.972078fps
+[04/25 17:34:35.805042][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.862633fps
+[04/25 17:34:35.834131][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.968102fps
+[04/25 17:34:35.870873][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.868580fps
+[04/25 17:34:36.138817][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 17:34:38.445886][warning][72286][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**90 logs in 12036ms**]
+[04/25 17:34:40.818991][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.922203fps
+[04/25 17:34:40.849116][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:34:40.885307][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 17:34:41.153411][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 17:34:45.833159][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.910271fps
+[04/25 17:34:45.864639][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:34:45.900662][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 17:34:46.167613][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.972078fps
+[04/25 17:34:50.847860][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.916235fps
+[04/25 17:34:50.878708][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 17:34:50.915372][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 17:34:51.183184][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 17:34:55.863818][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.904308fps
+[04/25 17:34:55.892385][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 17:34:55.930302][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 17:34:56.196935][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.974068fps
+[04/25 17:35:00.878345][info][72267][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.910271fps
+[04/25 17:35:00.907510][info][72266][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:35:00.944359][info][72284][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.916235fps
+[04/25 17:35:01.212807][info][72286][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 17:35:02.546214][warning][72537][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**186 logs in 24100ms, last: 17:35:02.420060**]
+[04/25 17:35:03.737784][info][72068][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:35:03.737816][info][72068][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:35:03.737839][info][72068][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:35:03.753316][info][72068][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:35:03.753379][info][72068][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:35:03.753397][info][72068][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:35:03.765943][info][72068][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:35:03.766008][info][72068][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:35:03.766015][info][72068][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:35:03.766936][info][72068][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:35:03.766988][info][72068][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x568C8BD2C650
+[04/25 17:35:03.767090][info][72068][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:35:03.768699][info][72068][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:35:03.768708][info][72068][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:35:03.768771][info][72068][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:35:03.769990][info][72068][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:35:03.770005][info][72068][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:35:04.628374][warning][72738][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**10 logs in 2082ms, last: 17:35:03.720832**]
+[04/25 17:38:42.967190][info][73721][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:38:42.967226][info][73721][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:38:42.967233][info][73721][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:38:42.967240][info][73721][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:38:44.971937][info][73721][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:38:44.971979][info][73721][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:38:44.972085][warning][73721][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:38:44.972102][warning][73721][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:38:44.972125][warning][73721][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:38:44.994725][info][73721][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:38:44.994779][info][73721][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x62A5402A38A0
+[04/25 17:38:45.004920][warning][73721][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:38:45.014479][info][73721][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:38:45.015424][info][73721][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:38:45.015458][info][73721][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:38:45.015482][info][73721][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:38:45.015496][info][73721][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:38:45.018826][info][73721][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:38:45.018845][info][73721][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:38:45.018857][info][73721][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:38:45.026069][info][73721][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:38:45.026088][info][73721][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:38:45.170997][warning][73883][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:38:45.176816][warning][73882][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16159, expected=1792000 @Depth
+[04/25 17:38:45.204514][info][73883][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:38:45.369141][warning][73882][ObException.hpp:48] Update data size(1823940) > data buffer size! (1792000)
+[04/25 17:38:45.369235][warning][73882][ObLibuvcDevicePort.cpp:465] Execute failure! A libobsensor_exception has occurred!
+ - where: ObLibuvcDevicePort.cpp(465):onFrameCallback
+ - msg: Update data size(1823940) > data buffer size! (1792000)
+ - type: N11libobsensor16memory_exceptionE
+[04/25 17:38:45.469830][info][73882][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:38:46.676382][warning][73892][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 17:38:48.178944][warning][73885][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16384, expected=1792000 @Depth [**27 logs in 3002ms, last: 17:38:45.265179**]
+[04/25 17:38:49.775299][warning][73939][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**23 logs in 3098ms, last: 17:38:49.585011**]
+[04/25 17:38:50.180642][info][73883][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.740517fps
+[04/25 17:38:50.182527][info][73882][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=15.181782fps
+[04/25 17:38:50.213570][info][73886][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.752398fps
+[04/25 17:38:50.488774][info][73892][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.187775fps
+[04/25 17:38:55.195742][info][73883][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.910271fps
+[04/25 17:38:55.196550][info][73882][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 17:38:55.229148][info][73886][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.904308fps
+[04/25 17:38:55.501023][info][73892][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.974068fps
+[04/25 17:38:55.784406][warning][73968][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**47 logs in 6009ms, last: 17:38:55.702252**]
+[04/25 17:39:00.211665][info][73882][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:39:00.213078][info][73883][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.892387fps
+[04/25 17:39:00.246740][info][73886][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.898344fps
+[04/25 17:39:00.516359][info][73892][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 17:39:05.226918][info][73882][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:39:05.229298][info][73883][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.904308fps
+[04/25 17:39:05.262862][info][73886][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.904308fps
+[04/25 17:39:05.537414][info][73892][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.958176fps
+[04/25 17:39:07.838045][warning][73892][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**94 logs in 12053ms**]
+[04/25 17:39:09.730288][info][73721][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:39:09.730322][info][73721][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:39:09.730342][info][73721][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:39:09.743059][info][73721][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:39:09.743120][info][73721][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:39:09.743135][info][73721][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:39:09.752814][info][73721][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:39:09.752879][info][73721][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:39:09.752884][info][73721][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:39:09.753806][info][73721][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:39:09.753848][info][73721][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x62A5402A38A0
+[04/25 17:39:09.753943][info][73721][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:39:09.755428][info][73721][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:39:09.755439][info][73721][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:39:09.755506][info][73721][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:39:09.756609][info][73721][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:39:09.756620][info][73721][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:39:10.138205][warning][74127][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**15 logs in 2300ms, last: 17:39:09.744646**]
+[04/25 17:45:18.256335][info][77077][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:45:18.256383][info][77077][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:45:18.256391][info][77077][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:45:18.256400][info][77077][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:45:20.281154][info][77077][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:45:20.281196][info][77077][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:45:20.281300][warning][77077][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:45:20.281317][warning][77077][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:45:20.281339][warning][77077][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:45:20.303900][info][77077][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:45:20.303960][info][77077][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x564CF3720000
+[04/25 17:45:20.313859][warning][77077][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:45:20.322442][info][77077][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:45:20.323328][info][77077][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:45:20.323346][info][77077][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:45:20.323361][info][77077][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:45:20.323369][info][77077][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:45:20.326673][info][77077][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:45:20.326691][info][77077][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:45:20.326702][info][77077][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:45:20.333636][info][77077][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:45:20.333654][info][77077][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:45:20.449270][warning][77355][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:45:20.502356][info][77355][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:45:20.641213][warning][77354][ObException.hpp:48] Update data size(1820445) > data buffer size! (1792000)
+[04/25 17:45:20.641319][warning][77354][ObLibuvcDevicePort.cpp:465] Execute failure! A libobsensor_exception has occurred!
+ - where: ObLibuvcDevicePort.cpp(465):onFrameCallback
+ - msg: Update data size(1820445) > data buffer size! (1792000)
+ - type: N11libobsensor16memory_exceptionE
+[04/25 17:45:20.733653][info][77354][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:45:22.039086][warning][77360][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 17:45:23.457667][warning][77357][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**3 logs in 3008ms, last: 17:45:20.483412**]
+[04/25 17:45:25.138721][warning][77393][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**23 logs in 3099ms, last: 17:45:24.946750**]
+[04/25 17:45:25.483275][info][77355][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=30.591974fps
+[04/25 17:45:25.516915][info][77358][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=30.121683fps
+[04/25 17:45:25.747365][info][77354][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=10.171520fps
+[04/25 17:45:25.749220][info][77360][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.193884fps
+[04/25 17:45:30.489850][info][77355][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.564522fps
+[04/25 17:45:30.522248][info][77358][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.564522fps
+[04/25 17:45:30.761229][info][77354][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 17:45:30.764745][info][77360][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 17:45:31.147604][warning][77435][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**46 logs in 6008ms, last: 17:45:31.065420**]
+[04/25 17:45:35.507920][info][77355][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.493822fps
+[04/25 17:45:35.541130][info][77358][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.487946fps
+[04/25 17:45:35.776568][info][77354][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:45:35.779958][info][77360][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 17:45:40.522438][info][77355][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.910271fps
+[04/25 17:45:40.556138][info][77358][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 17:45:40.791670][info][77354][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:45:40.795514][info][77360][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 17:45:43.166740][warning][77485][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**95 logs in 12019ms, last: 17:45:43.101263**]
+[04/25 17:45:45.538023][info][77355][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.904308fps
+[04/25 17:45:45.572629][info][77358][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.904308fps
+[04/25 17:45:45.805961][info][77354][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.972078fps
+[04/25 17:45:45.810189][info][77360][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 17:45:50.548309][info][77355][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.540916fps
+[04/25 17:45:50.581342][info][77358][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.546816fps
+[04/25 17:45:50.820775][info][77354][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:45:50.824470][info][77360][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.972078fps
+[04/25 17:45:55.563501][info][77355][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.910271fps
+[04/25 17:45:55.596426][info][77358][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 17:45:55.835972][info][77354][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.970090fps
+[04/25 17:45:55.839681][info][77360][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 17:45:55.900381][info][77077][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:45:55.900415][info][77077][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:45:55.900439][info][77077][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:45:55.910149][info][77077][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:45:55.910214][info][77077][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:45:55.910230][info][77077][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:45:55.919882][info][77077][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:45:55.919973][info][77077][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:45:55.919980][info][77077][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:45:55.920883][info][77077][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:45:55.920919][info][77077][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x564CF3720000
+[04/25 17:45:55.921018][info][77077][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:45:55.922703][info][77077][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:45:55.922719][info][77077][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:45:55.922785][info][77077][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:45:55.923947][info][77077][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:45:55.923958][info][77077][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:45:55.938742][warning][77579][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**101 logs in 12772ms, last: 17:45:55.839672**]
+[04/25 17:58:31.194465][info][82152][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 17:58:31.194510][info][82152][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 17:58:31.194518][info][82152][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:58:31.194527][info][82152][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 17:58:33.199032][info][82152][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 17:58:33.199080][info][82152][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 17:58:33.199181][warning][82152][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 17:58:33.199196][warning][82152][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 17:58:33.199220][warning][82152][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 17:58:33.222133][info][82152][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 17:58:33.222193][info][82152][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x7B5C7800D8C0
+[04/25 17:58:33.232432][warning][82152][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 17:58:33.241933][info][82152][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 17:58:33.242907][info][82152][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 17:58:33.242929][info][82152][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:58:33.242954][info][82152][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 17:58:33.242962][info][82152][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 17:58:33.246943][info][82152][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:58:33.246957][info][82152][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 17:58:33.246966][info][82152][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 17:58:33.254640][info][82152][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 17:58:33.254658][info][82152][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 17:58:33.366422][warning][82188][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color
+[04/25 17:58:33.416405][info][82188][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 17:58:33.444142][warning][82187][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=16135, expected=1792000 @Depth
+[04/25 17:58:33.639641][warning][82187][ObException.hpp:48] Update data size(1810216) > data buffer size! (1792000)
+[04/25 17:58:33.639714][warning][82187][ObLibuvcDevicePort.cpp:465] Execute failure! A libobsensor_exception has occurred!
+ - where: ObLibuvcDevicePort.cpp(465):onFrameCallback
+ - msg: Update data size(1810216) > data buffer size! (1792000)
+ - type: N11libobsensor16memory_exceptionE
+[04/25 17:58:33.740680][info][82187][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 17:58:34.958685][warning][82210][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 17:58:36.373796][warning][82189][VideoSensor.cpp:184] [AY6Z363006E] This frame will be dropped because jpg format verification failure! @Color [**3 logs in 3007ms, last: 17:58:33.394054**]
+[04/25 17:58:36.459986][warning][82205][VideoSensor.cpp:194] [AY6Z363006E] This frame will be dropped because the data size does not match the expectation! size=229261, expected=1792000 @Depth [**9 logs in 3015ms, last: 17:58:33.537102**]
+[04/25 17:58:37.989388][warning][82210][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**22 logs in 3030ms**]
+[04/25 17:58:38.385204][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.886431fps
+[04/25 17:58:38.418185][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.394121fps
+[04/25 17:58:38.490217][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=11.494253fps
+[04/25 17:58:38.796320][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.107016fps
+[04/25 17:58:43.387634][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.388245fps
+[04/25 17:58:43.421023][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.382372fps
+[04/25 17:58:43.526522][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.928515fps
+[04/25 17:58:43.832219][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.928515fps
+[04/25 17:58:44.037304][warning][82210][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**45 logs in 6047ms**]
+[04/25 17:58:48.416753][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.827005fps
+[04/25 17:58:48.449833][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.832935fps
+[04/25 17:58:48.552830][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.948269fps
+[04/25 17:58:48.859606][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.946290fps
+[04/25 17:58:53.438889][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.868580fps
+[04/25 17:58:53.472085][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.862633fps
+[04/25 17:58:53.575517][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.954211fps
+[04/25 17:58:53.880594][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.958176fps
+[04/25 17:58:56.087625][warning][82210][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**93 logs in 12050ms**]
+[04/25 17:58:58.465923][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.838871fps
+[04/25 17:58:58.498799][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.844807fps
+[04/25 17:58:58.592811][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.966115fps
+[04/25 17:58:58.902588][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.956193fps
+[04/25 17:59:03.468682][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.182491fps
+[04/25 17:59:03.502252][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.176657fps
+[04/25 17:59:03.608670][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.968102fps
+[04/25 17:59:03.913114][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 17:59:08.487439][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.089460fps
+[04/25 17:59:08.521363][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.089460fps
+[04/25 17:59:08.625908][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.966115fps
+[04/25 17:59:08.930817][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.966115fps
+[04/25 17:59:13.500947][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.722721fps
+[04/25 17:59:13.533849][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.728651fps
+[04/25 17:59:13.643199][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.964128fps
+[04/25 17:59:13.947703][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.966115fps
+[04/25 17:59:18.525156][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.850746fps
+[04/25 17:59:18.557774][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.856688fps
+[04/25 17:59:18.659605][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.968102fps
+[04/25 17:59:18.964340][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.966115fps
+[04/25 17:59:20.168430][warning][82210][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**183 logs in 24080ms**]
+[04/25 17:59:23.542399][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.898344fps
+[04/25 17:59:23.575488][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.892387fps
+[04/25 17:59:23.676973][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.966115fps
+[04/25 17:59:23.981508][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.966115fps
+[04/25 17:59:28.558544][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.904308fps
+[04/25 17:59:28.591976][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.904308fps
+[04/25 17:59:28.694651][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.964128fps
+[04/25 17:59:28.999921][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.964128fps
+[04/25 17:59:33.568373][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.341316fps
+[04/25 17:59:33.601555][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.341316fps
+[04/25 17:59:33.711196][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.966115fps
+[04/25 17:59:34.015226][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 17:59:38.596635][info][82188][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.832935fps
+[04/25 17:59:38.629545][info][82203][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.832935fps
+[04/25 17:59:38.729050][info][82187][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.964128fps
+[04/25 17:59:39.031891][info][82210][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.968102fps
+[04/25 17:59:39.279015][info][82152][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 17:59:39.279043][info][82152][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 17:59:39.279066][info][82152][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 17:59:39.290522][info][82152][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 17:59:39.290576][info][82152][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 17:59:39.290590][info][82152][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 17:59:39.303145][info][82152][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 17:59:39.303220][info][82152][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 17:59:39.303227][info][82152][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 17:59:39.304147][info][82152][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 17:59:39.304196][info][82152][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x7B5C7800D8C0
+[04/25 17:59:39.304276][info][82152][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:59:39.305908][info][82152][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:59:39.305919][info][82152][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:59:39.305955][info][82152][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 17:59:39.307062][info][82152][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 17:59:39.307073][info][82152][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 17:59:40.242076][warning][82608][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**148 logs in 20073ms, last: 17:59:39.233251**]
+[04/25 18:13:23.336609][info][85615][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 18:13:23.336660][info][85615][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 18:13:23.336668][info][85615][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 18:13:23.336677][info][85615][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 18:13:25.356521][info][85615][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 18:13:25.356583][info][85615][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 18:13:25.356686][warning][85615][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 18:13:25.356700][warning][85615][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 18:13:25.356725][warning][85615][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 18:13:25.379544][info][85615][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 18:13:25.379594][info][85615][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x7A49B400A5F0
+[04/25 18:13:25.389304][warning][85615][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 18:13:25.397835][info][85615][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 18:13:25.398705][info][85615][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 18:13:25.398731][info][85615][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 18:13:25.398746][info][85615][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 18:13:25.398752][info][85615][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 18:13:25.404866][info][85615][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 18:13:25.404887][info][85615][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 18:13:25.404896][info][85615][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 18:13:25.412338][info][85615][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 18:13:25.412358][info][85615][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 18:13:25.631839][info][85677][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 18:13:25.831728][info][85667][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 18:13:27.136082][warning][85684][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 18:13:30.235385][warning][85710][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**22 logs in 3099ms, last: 18:13:30.040848**]
+[04/25 18:13:30.645625][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.916235fps
+[04/25 18:13:30.645706][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.928171fps
+[04/25 18:13:30.839765][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=10.183706fps
+[04/25 18:13:30.944005][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.194080fps
+[04/25 18:13:35.654536][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.546816fps
+[04/25 18:13:35.654614][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.546816fps
+[04/25 18:13:35.850052][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:13:35.953566][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.982033fps
+[04/25 18:13:36.241414][warning][85754][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**47 logs in 6006ms, last: 18:13:36.154359**]
+[04/25 18:13:40.664750][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:13:40.664845][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:13:40.860246][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:13:40.964143][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:13:45.674613][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:13:45.674692][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:13:45.870435][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:13:45.974064][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:13:48.278960][warning][85684][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**93 logs in 12037ms**]
+[04/25 18:13:50.685482][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:13:50.685563][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:13:50.880783][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:13:50.984584][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:13:55.695957][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:13:55.696046][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:13:55.891242][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:13:55.994588][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:14:00.706023][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.335461fps
+[04/25 18:14:00.706117][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.341316fps
+[04/25 18:14:00.901410][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.780438fps
+[04/25 18:14:01.004586][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.780438fps
+[04/25 18:14:05.715402][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.546816fps
+[04/25 18:14:05.715488][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.546816fps
+[04/25 18:14:05.911677][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:14:06.015186][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:14:10.724767][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.746458fps
+[04/25 18:14:10.724886][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.746458fps
+[04/25 18:14:10.921906][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:14:11.025409][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:14:12.379269][warning][85894][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**184 logs in 24100ms, last: 18:14:12.228190**]
+[04/25 18:14:15.734317][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.740517fps
+[04/25 18:14:15.734413][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.740517fps
+[04/25 18:14:20.744599][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:14:20.744700][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:14:20.917628][warning][85615][Pipeline.cpp:305] [AY6Z363006E] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[04/25 18:14:24.918074][warning][86165][Pipeline.cpp:305] [AY6Z363006E] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 4000ms, last: 18:14:23.918081**]
+[04/25 18:14:25.755061][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:14:25.755153][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:14:30.765715][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:14:30.765816][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:14:30.918351][warning][86189][Pipeline.cpp:305] [AY6Z363006E] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**6 logs in 6000ms, last: 18:14:29.918776**]
+[04/25 18:14:35.775634][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:14:35.775745][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:14:40.786108][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:14:40.786219][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:14:42.919025][warning][86244][Pipeline.cpp:305] [AY6Z363006E] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**12 logs in 12000ms, last: 18:14:41.919995**]
+[04/25 18:14:45.796320][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:14:45.796433][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:14:46.194639][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=1.219063fps
+[04/25 18:14:46.198316][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=1.194098fps
+[04/25 18:14:46.294899][warning][85667][ObException.cpp:8] Timestamp anomaly detected, timestamp: 225190230, cacheTimestamp: 194129108 ,currentDiff: 31061122, maxValidTimestampDiff: 5000000
+[04/25 18:14:46.295016][warning][85667][SensorBase.cpp:418] [AY6Z363006E] Execute failure! A libobsensor_exception has occurred!
+ - where: SensorBase.cpp(418):outputFrame
+ - msg: Timestamp anomaly detected, timestamp: 225190230, cacheTimestamp: 194129108 ,currentDiff: 31061122, maxValidTimestampDiff: 5000000
+ - type: N11libobsensor23invalid_value_exceptionE
+[04/25 18:14:46.295026][error][85667][SensorBase.cpp:418] [AY6Z363006E] Timestamp anomaly detected, frame: 225190230, sensor: Depth
+[04/25 18:14:50.810337][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.118469fps
+[04/25 18:14:50.810422][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.118469fps
+[04/25 18:14:51.205207][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:14:51.208818][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.780438fps
+[04/25 18:14:55.820685][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.740517fps
+[04/25 18:14:55.820761][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.740517fps
+[04/25 18:14:56.215408][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:14:56.218438][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:15:00.429113][warning][86089][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**120 logs in 48049ms, last: 18:15:00.326711**]
+[04/25 18:15:00.831081][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:15:00.831162][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:15:01.225821][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:15:01.228783][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:15:05.841426][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:15:05.841514][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:15:06.236232][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:15:06.239164][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:15:06.920242][warning][86327][Pipeline.cpp:305] [AY6Z363006E] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**4 logs in 24001ms, last: 18:14:45.920466**]
+[04/25 18:15:10.851821][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:15:10.851897][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:15:11.246928][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:15:11.250127][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:15:15.862227][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:15:15.862308][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:15:16.258241][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.976057fps
+[04/25 18:15:16.265688][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.970090fps
+[04/25 18:15:20.872613][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:15:20.872698][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:15:21.267388][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.982033fps
+[04/25 18:15:21.270502][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.990009fps
+[04/25 18:15:25.883000][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:15:25.883077][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:15:26.277832][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:15:26.280597][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:15:30.893409][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:15:30.893510][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:15:31.288185][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:15:31.293042][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.974068fps
+[04/25 18:15:35.903874][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:15:35.903956][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:15:36.298437][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:15:36.301551][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.984026fps
+[04/25 18:15:40.914646][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:15:40.914884][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:15:41.308884][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:15:41.311969][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:15:45.924655][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:15:45.924740][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:15:46.319327][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:15:46.322130][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:15:50.935102][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:15:50.935194][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:15:51.329703][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:15:51.332412][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:15:55.945525][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:15:55.945624][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:15:56.340150][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:15:56.343051][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:16:00.451789][warning][85684][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**464 logs in 60022ms**]
+[04/25 18:16:00.955958][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:16:00.956036][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:16:01.350604][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:16:01.353603][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:16:05.964829][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.546816fps
+[04/25 18:16:05.964899][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.552717fps
+[04/25 18:16:06.361148][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:16:06.364602][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:16:10.975091][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:16:10.975193][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:16:11.371555][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:16:11.375131][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:16:15.987001][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.734583fps
+[04/25 18:16:15.987085][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.728651fps
+[04/25 18:16:16.381940][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:16:16.384920][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.982033fps
+[04/25 18:16:20.997497][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:16:20.997579][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:16:21.392395][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:16:21.395794][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:16:26.007939][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:16:26.008030][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:16:26.402910][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:16:26.406064][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:16:31.018394][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:16:31.018490][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:16:31.413336][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:16:31.416473][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:16:36.028506][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.740517fps
+[04/25 18:16:36.028585][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.740517fps
+[04/25 18:16:36.423880][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:16:36.427389][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:16:41.039800][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.535023fps
+[04/25 18:16:41.039896][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.535023fps
+[04/25 18:16:41.434243][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:16:41.437017][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:16:46.049806][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:16:46.049896][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:16:46.444889][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:16:46.448472][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:16:51.060276][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:16:51.060369][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:16:51.455264][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:16:51.458873][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:16:56.070976][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:16:56.071098][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:16:56.465982][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:16:56.469404][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:17:00.477419][warning][85684][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**464 logs in 60025ms**]
+[04/25 18:17:01.081247][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:17:01.081328][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:17:01.476154][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:17:01.479369][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:17:06.091751][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:17:06.091831][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:17:06.486655][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:17:06.490081][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:17:11.102220][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:17:11.102316][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:17:11.497151][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:17:11.500433][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:17:16.112690][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:17:16.112790][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:17:16.507657][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:17:16.510963][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:17:21.123176][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:17:21.123254][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:17:21.518096][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:17:21.521193][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:17:26.134930][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:17:26.138510][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.910271fps
+[04/25 18:17:26.528593][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:17:26.531720][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:17:31.144173][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:17:31.144261][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.964043fps
+[04/25 18:17:31.540752][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.976057fps
+[04/25 18:17:31.545554][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.972078fps
+[04/25 18:17:36.154676][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:17:36.154768][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:17:36.549604][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.982033fps
+[04/25 18:17:36.553083][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.984026fps
+[04/25 18:17:41.165187][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:17:41.165289][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:17:41.560066][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:17:41.563276][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:17:46.176656][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:17:46.176905][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:17:46.570595][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:17:46.573683][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:17:51.186527][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:17:51.186661][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:17:51.581109][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:17:51.584411][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:17:56.196664][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:17:56.196751][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:17:56.591773][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:17:56.595285][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:18:00.502897][warning][85684][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**466 logs in 60025ms**]
+[04/25 18:18:01.207178][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:18:01.207269][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:18:01.602100][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:18:01.605431][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:18:06.217713][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:18:06.217795][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:18:06.612610][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:18:06.615653][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:18:11.228196][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:18:11.228283][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:18:11.623123][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:18:11.626134][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:18:16.238723][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:18:16.238802][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:18:16.633833][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:18:16.637412][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:18:21.249205][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:18:21.249287][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:18:21.644133][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:18:21.647268][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:18:26.259715][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:18:26.259800][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:18:26.654714][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:18:26.657695][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:18:31.270479][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:18:31.270793][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:18:31.665184][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:18:31.669498][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.976057fps
+[04/25 18:18:36.280956][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:18:36.283741][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.922203fps
+[04/25 18:18:36.675724][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:18:36.678860][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.982033fps
+[04/25 18:18:41.291297][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:18:41.291392][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.952078fps
+[04/25 18:18:41.686216][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:18:41.689183][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:18:46.302188][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:18:46.302308][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:18:46.696748][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:18:46.699777][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:18:51.312332][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:18:51.312438][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:18:51.707219][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:18:51.710376][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:18:56.322842][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:18:56.322934][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:18:56.717746][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:18:56.720976][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:19:00.603766][warning][88332][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**466 logs in 60100ms, last: 18:19:00.428624**]
+[04/25 18:19:01.333388][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:19:01.333507][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:19:01.728303][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:19:01.731531][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:19:06.343946][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:19:06.344030][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:19:06.738832][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:06.741923][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:19:11.354471][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:19:11.354565][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:19:11.749343][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:19:11.753690][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.976057fps
+[04/25 18:19:16.364953][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:19:16.365032][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:19:16.759868][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:16.763161][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:19:21.375598][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:19:21.375677][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:19:21.770500][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.978048fps
+[04/25 18:19:21.773644][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:19:26.386128][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.934143fps
+[04/25 18:19:26.386215][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.934143fps
+[04/25 18:19:26.780912][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:26.784306][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:19:31.395941][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.946098fps
+[04/25 18:19:31.396025][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:19:31.790828][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:31.793873][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.982033fps
+[04/25 18:19:36.405854][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:19:36.405932][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.946098fps
+[04/25 18:19:36.800734][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:36.803820][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:19:41.415778][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:19:41.415865][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:19:41.810656][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:41.813916][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:19:46.425714][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:19:46.425798][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:19:46.820591][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:46.827213][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.972078fps
+[04/25 18:19:51.435656][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:19:51.435754][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:19:51.830543][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:51.833912][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.988014fps
+[04/25 18:19:56.438539][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.582253fps
+[04/25 18:19:56.438624][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.582253fps
+[04/25 18:19:56.840570][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:19:56.843921][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:20:00.629056][warning][89034][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**460 logs in 60025ms, last: 18:19:59.448886**]
+[04/25 18:20:01.452228][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.517351fps
+[04/25 18:20:01.452327][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.517351fps
+[04/25 18:20:03.553848][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=4.022047fps
+[04/25 18:20:03.557958][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=4.021448fps
+[04/25 18:20:06.464090][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.329609fps
+[04/25 18:20:06.464169][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.329609fps
+[04/25 18:20:08.563977][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:20:08.567344][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:20:11.475720][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.734583fps
+[04/25 18:20:11.475831][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.734583fps
+[04/25 18:20:13.573795][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:20:13.576951][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.982033fps
+[04/25 18:20:16.485709][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:20:16.485804][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:20:18.583770][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:20:18.587258][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:20:21.495698][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:20:21.495783][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:20:23.593790][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:20:23.596929][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.982033fps
+[04/25 18:20:26.505700][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:20:26.505783][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:20:28.603815][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:20:28.606863][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.980040fps
+[04/25 18:20:31.515739][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:20:31.515833][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:20:33.613832][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:20:33.617176][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.978048fps
+[04/25 18:20:36.526035][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.734583fps
+[04/25 18:20:36.526122][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.734583fps
+[04/25 18:20:38.623883][info][85667][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=9.980040fps
+[04/25 18:20:38.626513][info][85684][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=9.982033fps
+[04/25 18:20:41.536065][info][85677][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:20:41.536133][info][85682][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.940119fps
+[04/25 18:20:43.100216][info][85615][Pipeline.cpp:336] [AY6Z363006E] Try to stop pipeline!
+[04/25 18:20:43.100250][info][85615][Pipeline.cpp:312] [AY6Z363006E] Try to stop streams!
+[04/25 18:20:43.100274][info][85615][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Color
+[04/25 18:20:43.110767][info][85615][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Color
+[04/25 18:20:43.110851][info][85615][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Color
+[04/25 18:20:43.110867][info][85615][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPING@Depth
+[04/25 18:20:43.124512][info][85615][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STOPPED@Depth
+[04/25 18:20:43.124592][info][85615][Pipeline.cpp:326] [AY6Z363006E] Sensor stream stopped, sensorType=Depth
+[04/25 18:20:43.124598][info][85615][Pipeline.cpp:332] [AY6Z363006E] Stop streams done!
+[04/25 18:20:43.125495][info][85615][Pipeline.cpp:356] [AY6Z363006E] Stop pipeline done!
+[04/25 18:20:43.125536][info][85615][Pipeline.cpp:53] [AY6Z363006E] Pipeline destroyed! @0x7A49B400A5F0
+[04/25 18:20:43.125618][info][85615][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 18:20:43.127237][info][85615][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 18:20:43.127246][info][85615][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 18:20:43.127307][info][85615][SensorBase.cpp:47] [AY6Z363006E] SensorBase is destroyed
+[04/25 18:20:43.128495][info][85615][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[04/25 18:20:43.128512][info][85615][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[04/25 18:20:43.453376][warning][89803][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**296 logs in 42824ms, last: 18:20:43.035031**]
+[04/25 18:43:30.490493][info][95085][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/25 18:43:30.490556][info][95085][DeviceManager.cpp:25] Current found device(s): (1)
+[04/25 18:43:30.490566][info][95085][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 18:43:30.490576][info][95085][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/25 18:43:32.494839][info][95085][DeviceManager.cpp:25] Current device(s) list: (1)
+[04/25 18:43:32.494884][info][95085][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY6Z363006E, Connection: USB2.0
+[04/25 18:43:32.494982][warning][95085][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[04/25 18:43:32.494998][warning][95085][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[04/25 18:43:32.495018][warning][95085][PropertyServer.cpp:87] [AY6Z363006E] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[04/25 18:43:32.517946][info][95085][DeviceManager.cpp:194] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY6Z363006E FW: 1.4.92
+[04/25 18:43:32.517998][info][95085][Pipeline.cpp:42] [AY6Z363006E] Pipeline created with device: {name: Gemini 2, sn: AY6Z363006E}, @0x7BC6E0126610
+[04/25 18:43:32.527649][warning][95085][SensorBase.cpp:147] [AY6Z363006E] Failed to update default stream profile for sensor due to no matching stream profile found
+[04/25 18:43:32.536290][info][95085][Pipeline.cpp:216] [AY6Z363006E] Check and set config done!
+[04/25 18:43:32.537163][info][95085][Pipeline.cpp:254] [AY6Z363006E] Try to start streams!
+[04/25 18:43:32.537180][info][95085][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 18:43:32.537194][info][95085][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Depth
+[04/25 18:43:32.537201][info][95085][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Depth, format: Y14, width: 1280, height: 800, fps: 10}
+[04/25 18:43:32.543294][info][95085][VideoSensor.cpp:58] [AY6Z363006E] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 18:43:32.543313][info][95085][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STARTING@Color
+[04/25 18:43:32.543321][info][95085][VideoSensor.cpp:127] [AY6Z363006E] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[04/25 18:43:32.550789][info][95085][Pipeline.cpp:270] [AY6Z363006E] Start streams done!
+[04/25 18:43:32.550824][info][95085][Pipeline.cpp:238] [AY6Z363006E] Pipeline start done!
+[04/25 18:43:32.710831][info][95134][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Color
+[04/25 18:43:32.977318][info][95124][SensorBase.cpp:213] [AY6Z363006E] Stream state changed to STREAMING@Depth
+[04/25 18:43:34.282301][warning][95150][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset!
+[04/25 18:43:37.287732][warning][95150][Pipeline.cpp:295] [AY6Z363006E] Output frameset queue is full, drop oldest frameset! [**22 logs in 3005ms**]
+[04/25 18:43:37.720773][info][95134][VideoSensor.cpp:153] [AY6Z363006E] Color backend frame callback, frameRate=29.940119fps
+[04/25 18:43:37.720863][info][95135][SensorBase.cpp:370] [AY6Z363006E] Color Streaming... frameRate=29.952078fps
+[04/25 18:43:37.985640][info][95124][VideoSensor.cpp:153] [AY6Z363006E] Depth backend frame callback, frameRate=10.183706fps
+[04/25 18:43:38.089108][info][95150][SensorBase.cpp:370] [AY6Z363006E] Depth Streaming... frameRate=10.196078fps
+[04/26 15:15:09.054812][info][20544][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/26 15:15:09.054862][info][20544][DeviceManager.cpp:25] Current found device(s): (0)
+[04/26 15:15:09.054875][info][20544][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/26 15:15:11.074129][info][20544][DeviceManager.cpp:25] Current device(s) list: (0)
+[04/26 15:15:11.074168][warning][20544][ObException.hpp:48] No device found
+[04/26 15:40:12.354144][info][27780][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/26 15:40:12.354189][info][27780][DeviceManager.cpp:25] Current found device(s): (0)
+[04/26 15:40:12.354203][info][27780][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/26 15:40:14.376048][info][27780][DeviceManager.cpp:25] Current device(s) list: (0)
+[04/26 15:40:14.376086][warning][27780][ObException.hpp:48] No device found
+[04/26 15:42:21.093692][info][27967][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/26 15:42:21.093751][info][27967][DeviceManager.cpp:25] Current found device(s): (0)
+[04/26 15:42:21.093764][info][27967][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/26 15:42:23.109859][info][27967][DeviceManager.cpp:25] Current device(s) list: (0)
+[04/26 15:42:23.109897][warning][27967][ObException.hpp:48] No device found
+[04/26 15:43:52.954550][info][28194][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[04/26 15:43:52.954591][info][28194][DeviceManager.cpp:25] Current found device(s): (0)
+[04/26 15:43:52.954605][info][28194][DeviceManager.cpp:339] Enable net device enumeration: true
+[04/26 15:43:54.963072][info][28194][DeviceManager.cpp:25] Current device(s) list: (0)
+[04/26 15:43:54.963109][warning][28194][ObException.hpp:48] No device found
