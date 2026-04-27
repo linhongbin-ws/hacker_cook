@@ -1,0 +1,9 @@
+data/
+ref/
+**/__pycache__/
+**/*.codex
+**/*.claude
+**/*.cursor/
+**/*.vscode/
+Log/
+output/

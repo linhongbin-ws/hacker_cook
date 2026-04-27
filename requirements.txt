@@ -1,0 +1,5 @@
+pyorbbecsdk2
+numpy
+opencv-python
+plyfile
+open3d

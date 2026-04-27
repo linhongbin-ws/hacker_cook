@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reBot // 具身智能展示系统</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        // ================================================================
+        // 核心配置文件：比赛最后阶段只需修改这里的内容
+        // ================================================================
+        const presentationConfig = {
+            system: {
+                name: "reBot // B601-DM",
+                mode: "AUTONOMOUS_MODE",
+                compute: "Orin NX 157 TOPS",
+                uptime: "47:12:08"
+            },
+            context: {
+                title: "Reconstructing Cooking.",
+                desc: "基于 reBot B601-DM 的物理约束，我们将烹饪解构为连续动力学与三维目标检测。",
+                cards: [
+                    { label: "PHYSICAL LIMIT", value: "1.5 kg", detail: "额定负载极限。放弃传统颠勺，依靠 6 DOF 腕部微操突破负载边界。" },
+                    { label: "TASK 01: NAME", value: "黄金蛋炒饭", detail: "挑战连续动力学：应用 LeRobot 模仿学习，对抗颗粒物在多体物理碰撞下的受力不均。" },
+                    { label: "TASK 02: NAME", value: "可乐鸡翅", detail: "挑战非结构化目标识别：利用 Gemini 2 解决高反光表面的 3D 点云抓取。" }
+                ]
+            },
+            dashboard: {
+                cameraLabel: "CAM_01: ORBBEC_GEMINI_2_ACTIVE_IR",
+                vlaLatency: "42ms",
+                errorBound: "0.12mm"
+            },
+            // [新增] 菜谱与动作矩阵配置
+            recipes: {
+                cola_wings: {
+                    name: "可乐鸡翅",
+                    actions: [
+                        { id: "pour_wings", label: "倒入鸡翅", tsk: "TSK_01" },
+                        { id: "open_lid", label: "打开盖子", tsk: "TSK_02" },
+                        { id: "stir", label: "进行搅拌", tsk: "TSK_03" }
+                    ]
+                },
+                fried_rice: {
+                    name: "黄金蛋炒饭",
+                    actions: [
+                        { id: "pour_egg", label: "倒入鸡蛋", tsk: "TSK_01" },
+                        { id: "pour_rice", label: "倒入米饭", tsk: "TSK_02" },
+                        { id: "open_lid_rice", label: "打开锅盖", tsk: "TSK_03" },
+                        { id: "toss", label: "进行翻炒", tsk: "TSK_04" }
+                    ]
+                }
+            },
+            metrics: [
+                { title: "推理延迟", value: "42", unit: "ms", desc: "边缘算力保障实时避障与姿态纠正。" },
+                { title: "轨迹误差", value: "< 0.5", unit: "mm", desc: "高精度运动控制还原人类烹饪轨迹精度。" },
+                { title: "抓取成功率", value: "96.4", unit: "%", desc: "克服复杂表面与光照环境下的感知挑战。" },
+                { title: "综合评分", value: "5.0", unit: "pts", desc: "色泽/质地/完成度综合闭环评价。" }
+            ],
+            iteration: [
+                { time: "T-Minus 36:00", status: "FAILURE", title: "物理引擎偏差", desc: "初始扭矩无法击破隔夜饭静摩擦力，导致米粒焦化。" },
+                { time: "T-Minus 14:00", status: "CORNER CASE", title: "视觉遮挡挑战", desc: "俯视视角盲区导致翻面失败。引入混合状态机补偿决策。" },
+                { time: "T-Minus 02:00", status: "SUCCESS", title: "全流程贯通", desc: "端到端执行稳定，显存与负载处于安全区间。" }
+            ]
+        };
+
+        // ================================================================
+        // 渲染与交互逻辑
+        // ================================================================
+        let isExecuting = false;
+        let currentRecipe = 'cola_wings';
+
+        function render() {
+            // 渲染基础文本 (保留原有逻辑)
+            document.getElementById('sys-name').innerText = presentationConfig.system.name;
+            document.getElementById('sys-compute').innerText = presentationConfig.system.compute;
+            document.getElementById('sys-latency').innerText = presentationConfig.dashboard.vlaLatency;
+            document.getElementById('sys-err').innerText = presentationConfig.dashboard.errorBound;
+
+            document.getElementById('ctx-title').innerHTML = presentationConfig.context.title + `<br><span class="text-white/40">Cooking.</span>`;
+            document.getElementById('ctx-desc').innerText = presentationConfig.context.desc;
+            
+            const ctxGrid = document.getElementById('ctx-grid');
+            ctxGrid.innerHTML = presentationConfig.context.cards.map(c => `
+                <div class="p-8 border border-white/10 bg-[#111]">
+                    <h3 class="font-mono text-[10px] text-white/50 mb-6 uppercase tracking-widest">${c.label}</h3>
+                    <p class="text-4xl font-bold text-[#FF5722] mb-2">${c.value}</p>
+                    <p class="text-xs text-white/70 leading-relaxed">${c.detail}</p>
+                </div>
+            `).join('');
+
+            const metricsGrid = document.getElementById('metrics-grid');
+            metricsGrid.innerHTML = presentationConfig.metrics.map(m => `
+                <div class="bg-[#111] p-8 border border-white/5">
+                    <p class="font-mono text-[10px] text-white/50 mb-2 uppercase">${m.title}</p>
+                    <div class="flex items-baseline gap-1">
+                        <p class="text-5xl font-mono text-white">${m.value}</p>
+                        <p class="font-mono text-sm text-white/50">${m.unit}</p>
+                    </div>
+                    <p class="text-[10px] text-white/40 mt-4 leading-relaxed">${m.desc}</p>
+                </div>
+            `).join('');
+
+            const iterList = document.getElementById('iter-list');
+            iterList.innerHTML = presentationConfig.iteration.map(i => `
+                <div class="relative">
+                    <span class="absolute -left-[37px] top-1 w-2 h-2 rounded-full bg-black border-2 border-[#FF5722]"></span>
+                    <p class="font-mono text-[10px] text-[#FF5722] mb-1 tracking-tighter">${i.time} | ${i.status}</p>
+                    <h3 class="text-lg font-bold mb-2 text-white">${i.title}</h3>
+                    <p class="text-xs text-white/50 leading-relaxed">${i.desc}</p>
+                </div>
+            `).join('');
+
+            // 初始化加载配方
+            switchRecipe('cola_wings');
+        }
+
+        // [新增] 切换菜谱配方函数
+        function switchRecipe(recipeId) {
+            if (isExecuting) return; // 执行动作期间禁止切换菜谱
+            currentRecipe = recipeId;
+
+            // 更新选项卡 UI 状态
+            document.querySelectorAll('.recipe-tab').forEach(tab => {
+                if (tab.dataset.recipe === recipeId) {
+                    tab.classList.add('bg-[#00FF41]', 'text-black');
+                    tab.classList.remove('text-[#00FF41]', 'hover:bg-[#00FF41]/10');
+                } else {
+                    tab.classList.remove('bg-[#00FF41]', 'text-black');
+                    tab.classList.add('text-[#00FF41]', 'hover:bg-[#00FF41]/10');
+                }
+            });
+
+            // 渲染对应的动作按钮阵列
+            const container = document.getElementById('action-btn-container');
+            const actions = presentationConfig.recipes[recipeId].actions;
+            container.innerHTML = actions.map(a => `
+                <button class="action-btn border border-[#00FF41]/50 text-[#00FF41] text-[10px] tracking-widest py-2 px-1 hover:bg-[#00FF41]/10 transition-all" onclick="triggerAction('${a.id}', this)">
+                    <span class="opacity-50 mr-1">${a.tsk}</span> ${a.label}
+                </button>
+            `).join('');
+
+            document.getElementById('replay-status').textContent = `SYSTEM IDLE - [${presentationConfig.recipes[recipeId].name}] LOADED`;
+        }
+
+        // 执行动作函数
+        async function triggerAction(actionId, btnElement) {
+            if (isExecuting) return;
+
+            const statusLabel = document.getElementById('replay-status');
+            const allBtns = document.querySelectorAll('.action-btn');
+            const tabs = document.querySelectorAll('.recipe-tab');
+            const originalText = btnElement.innerHTML;
+
+            // 锁定按钮与选项卡
+            isExecuting = true;
+            allBtns.forEach(b => {
+                b.classList.add('opacity-30', 'cursor-not-allowed');
+                b.classList.remove('hover:bg-[#00FF41]/10');
+            });
+            tabs.forEach(t => t.classList.add('opacity-30', 'cursor-not-allowed'));
+
+            // 激活当前执行按钮样式
+            btnElement.classList.remove('opacity-30');
+            btnElement.classList.add('bg-[#00FF41]', 'text-black', 'animate-pulse');
+            btnElement.innerHTML = `[ RUNNING ]`;
+            statusLabel.textContent = `EXECUTING TRAJECTORY: ${actionId.toUpperCase()}`;
+
+            function unlock(msg) {
+                allBtns.forEach(b => {
+                    b.classList.remove('opacity-30', 'cursor-not-allowed', 'bg-[#00FF41]', 'text-black', 'animate-pulse');
+                    b.classList.add('hover:bg-[#00FF41]/10');
+                });
+                tabs.forEach(t => t.classList.remove('opacity-30', 'cursor-not-allowed'));
+                btnElement.innerHTML = originalText;
+                statusLabel.textContent = msg;
+                isExecuting = false;
+            }
+
+            // 启动动作
+            try {
+                const res = await fetch(`/action/${actionId}`, { method: 'POST' });
+                if (!res.ok) {
+                    const body = await res.json().catch(() => ({}));
+                    unlock(`ERROR: ${body.message || res.statusText}`);
+                    return;
+                }
+            } catch (e) {
+                unlock(`ERROR: ${e.message}`);
+                return;
+            }
+
+            // 轮询直到完成
+            const poll = setInterval(async () => {
+                try {
+                    const res = await fetch('/action/status');
+                    const body = await res.json();
+                    if (body.status === 'done' || body.status === 'idle') {
+                        clearInterval(poll);
+                        unlock(`COMPLETED: ${actionId.toUpperCase()} ✓`);
+                    }
+                } catch (e) {
+                    clearInterval(poll);
+                    unlock(`ERROR: ${e.message}`);
+                }
+            }, 1000);
+        }
+
+        window.onload = render;
+    </script>
+    <style>
+        body { background-color: #050505; color: #F5F5F7; font-family: 'Inter', sans-serif; }
+        .grid-bg { background-image: linear-gradient(rgba(0, 255, 65, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 255, 65, 0.05) 1px, transparent 1px); background-size: 20px 20px; }
+        .terminal-scroll { animation: scrollUp 15s linear infinite; }
+        @keyframes scrollUp { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
+        .blink { animation: blinker 1.5s step-end infinite; }
+        @keyframes blinker { 50% { opacity: 0; } }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 border-b border-white/10 bg-black/80 backdrop-blur-md">
+        <div class="max-w-[1400px] mx-auto px-6 py-4 flex justify-between items-center text-[10px] font-mono tracking-widest">
+            <span id="sys-name" class="font-bold text-white">SYSTEM_NAME</span>
+            <div class="flex gap-12">
+                <span>COMPUTE: <span id="sys-compute" class="text-white">---</span></span>
+                <span>LATENCY: <span id="sys-latency" class="text-white">---</span></span>
+                <span>ERROR: <span id="sys-err" class="text-white">---</span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center px-6 max-w-[1400px] mx-auto pt-20">
+        <h1 id="ctx-title" class="text-6xl md:text-8xl font-extrabold tracking-tighter leading-[0.9] mb-8">Title</h1>
+        <p id="ctx-desc" class="max-w-2xl text-lg text-white/60 font-light mb-16 leading-relaxed">Description...</p>
+        <div id="ctx-grid" class="grid grid-cols-1 md:grid-cols-3 gap-1"></div>
+    </section>
+
+    <section class="py-24 bg-black border-y border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 h-[75vh] min-h-[600px] grid grid-cols-12 grid-rows-6 gap-2 font-mono">
+            <div class="col-span-8 row-span-6 border border-[#00FF41]/20 bg-[#050505] relative overflow-hidden">
+                <div class="absolute top-4 left-4 z-10 bg-black/80 p-2 text-[10px] text-[#00FF41] border border-[#00FF41]/30">LIVE_FEED</div>
+                <img src="https://images.unsplash.com/photo-1623961990059-28356e226a11?auto=format&fit=crop&q=80&w=1200" class="w-full h-full object-cover grayscale opacity-40">
+                <div class="absolute inset-0 grid-bg opacity-30"></div>
+                <div class="absolute top-1/2 left-1/3 w-32 h-24 border border-[#00FF41] bg-[#00FF41]/5">
+                    <span class="absolute -top-4 left-0 text-[8px] bg-[#00FF41] text-black px-1">TRACKING_TARGET</span>
+                </div>
+            </div>
+            
+            <div class="col-span-4 row-span-3 border border-[#00FF41]/20 p-4 overflow-hidden relative bg-[#050505]">
+                <div class="text-[10px] text-[#00FF41]/50 mb-4 border-b border-[#00FF41]/20 pb-2">EXECUTION_LOG</div>
+                <div class="terminal-scroll text-[10px] text-[#00FF41]/80 space-y-1">
+                    <p>> [SYS] Initiating action...</p>
+                    <p>> [AI] Inferencing state space...</p>
+                    <p>> [HW] Actuating joint motors...</p>
+                    <br>
+                    <p>> [SYS] Initiating action...</p>
+                </div>
+            </div>
+
+            <div class="col-span-4 row-span-3 border border-[#00FF41]/20 p-4 bg-[#050505] flex flex-col">
+                <div class="flex justify-between items-center text-[10px] text-[#00FF41]/50 mb-3 border-b border-[#00FF41]/20 pb-2">
+                    <span>SYS_METRICS</span>
+                    <span class="flex gap-4"><span class="text-white">TMP: 42°C</span> <span class="text-white">MEM: 82%</span></span>
+                </div>
+                
+                <div class="flex justify-between items-center text-[10px] text-[#00FF41]/50 mb-2 mt-2">
+                    <span>ACTION_MATRIX</span>
+                    <div class="flex gap-2">
+                        <button class="recipe-tab border border-[#00FF41]/50 px-2 py-0.5 transition-colors" data-recipe="cola_wings" onclick="switchRecipe('cola_wings')">可乐鸡翅</button>
+                        <button class="recipe-tab border border-[#00FF41]/50 px-2 py-0.5 transition-colors" data-recipe="fried_rice" onclick="switchRecipe('fried_rice')">黄金炒饭</button>
+                    </div>
+                </div>
+                
+                <div id="action-btn-container" class="grid grid-cols-2 gap-2 mt-auto content-start min-h-[110px]">
+                    </div>
+                
+                <p id="replay-status" class="text-[9px] text-[#00FF41]/40 mt-3 text-center tracking-widest uppercase">SYSTEM IDLE - AWAITING COMMAND</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6 max-w-[1400px] mx-auto">
+        <div id="metrics-grid" class="grid grid-cols-1 md:grid-cols-4 gap-1"></div>
+    </section>
+
+    <section id="iteration" class="py-32 px-6 max-w-4xl mx-auto border-t border-white/10">
+        <h2 class="text-3xl font-bold mb-16 tracking-tight">Data Evolution</h2>
+        <div id="iter-list" class="space-y-12 border-l border-white/10 pl-8 relative"></div>
+    </section>
+
+</body>
+</html>
